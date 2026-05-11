@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Boka din bungalow hos R-P Loge. Välj mellan standard, deluxe eller familjerum i en lugn strandnära miljö.">
+    <title>R-P Loge | Boka</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="page-wrapper">
+
+        <header class="top-header">
+            <div class="logo-box">
+                <img src="images/r-ploge.webp" alt="r-p loge logotyp">
+            </div>
+            <div class="banner-box">
+                <img src="images/bungalows.webp" alt="Bungalows vid stranden">
+            </div>
+        </header>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Öppna meny" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="main-menu" id="mainNav" aria-label="Huvudmeny">
+            <a href="index.html">Välkommen</a>
+            <a href="boka.html" class="active">Boka</a>
+            <a href="hitta.html">Hitta</a>
+            <a href="kontakt.html">Kontakta</a>
+            <a href="om-oss.html">Om oss</a>
+            <a href="recensioner.html">Recensioner</a>
+        </nav>
+
+        <main class="content-grid">
+
+            <section class="content-box booking-box">
+                <h1>Boka</h1>
+
+                <form class="booking-form" action="#" method="post" aria-label="Bokningsformulär">
+
+                    <label for="fornamn">Förnamn</label>
+                    <input type="text" id="fornamn" name="fornamn" required>
+
+                    <label for="efternamn">Efternamn</label>
+                    <input type="text" id="efternamn" name="efternamn" required>
+
+                    <label for="telefon">Telefon</label>
+                    <input type="tel" id="telefon" name="telefon" pattern="[0-9\s\-+]{7,15}" required>
+
+                    <label for="ankomst">Ankomstdatum</label>
+                    <input type="date" id="ankomst" name="ankomst" required>
+
+                    <label for="avresa">Avresedatum</label>
+                    <input type="date" id="avresa" name="avresa" required>
+
+                    <label for="rumstyp">Bungalowtyp</label>
+                    <select id="rumstyp" name="rumstyp" required>
+                        <option value="">Välj bungalow</option>
+                        <option value="standard">Standard</option>
+                        <option value="deluxe">Deluxe</option>
+                        <option value="familj">Familjerum</option>
+                    </select>
+
+                    <label for="ovrigt">Övrigt</label>
+                    <textarea id="ovrigt" name="ovrigt" rows="4"></textarea>
+
+                    <button type="submit">Skicka bokning</button>
+
+                </form>
+            </section>
+
+            <section class="content-box gallery-box">
+                <h2>Våra bungalows</h2>
+
+                <div class="gallery-grid">
+                    <img src="images/bungalow1.webp" alt="Strandnära bungalows" loading="lazy">
+                    <img src="images/bungalow4.webp" alt="Bungalow i naturen" loading="lazy">
+                    <img src="images/bungalow2.webp" alt="Bungalow med altan" loading="lazy">
+                    <img src="images/bungalow3.webp" alt="Bungalow vid stig" loading="lazy">
+                    <img src="images/bungalow5.webp" alt="Bungalow vid havet" loading="lazy">
+                    <img src="images/bungalow6.webp" alt="Bungalow vid stranden" loading="lazy">
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            <div>🏖️ R-P Loge | Gårdsgatan 4 | 462 40 Vänersborg</div>
+            <div>☎ 015 - 234 123 | ✉ info@rploge.se</div>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

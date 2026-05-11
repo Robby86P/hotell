@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Kontakta R-P Loge för frågor om bokning, boende och vägbeskrivning. Här hittar du våra kontaktuppgifter och kontaktformulär.">
+    <title>R-P Loge | Kontakt</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="page-wrapper">
+
+        <header class="top-header">
+            <div class="logo-box">
+                <img src="images/r-ploge.webp" alt="r-p loge logotyp">
+            </div>
+            <div class="banner-box">
+                <img src="images/bungalows.webp" alt="Bungalows vid stranden">
+            </div>
+        </header>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Öppna meny" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="main-menu" id="mainNav" aria-label="Huvudmeny">
+            <a href="index.html">Välkommen</a>
+            <a href="boka.html">Boka</a>
+            <a href="hitta.html">Hitta</a>
+            <a href="kontakt.html" class="active">Kontakta</a>
+            <a href="om-oss.html">Om oss</a>
+            <a href="recensioner.html">Recensioner</a>
+        </nav>
+
+        <main class="content-grid">
+
+            <section class="content-box">
+                <h1>Kontakta oss</h1>
+
+                <p><strong>Adress:</strong> Gårdsgatan 4, 462 40 Vänersborg</p>
+                <p><strong>Telefon:</strong> 015 - 234 123</p>
+                <p><strong>E-post:</strong> info@rploge.se</p>
+                <p><strong>Hemsida:</strong> www.rploge.se</p>
+
+                <p class="contact-info">
+                    Vid hög belastning kan det vara svårt att nå oss via telefon.
+                    Har du frågor är du välkommen att mejla oss – vi svarar så snart vi kan.
+                    Om du inte fått svar inom två dagar, kontrollera din skräppost.
+                </p>
+            </section>
+
+            <section class="content-box">
+                <h2>Skicka meddelande</h2>
+
+                <form class="contact-form" action="#" method="post" aria-label="Kontaktformulär">
+
+                    <label for="fornamn">Förnamn</label>
+                    <input type="text" id="fornamn" name="fornamn" required>
+
+                    <label for="efternamn">Efternamn</label>
+                    <input type="text" id="efternamn" name="efternamn" required>
+
+                    <label for="email">E-post</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="meddelande">Meddelande</label>
+                    <textarea id="meddelande" name="meddelande" rows="5" required></textarea>
+
+                    <button type="submit">Skicka meddelande</button>
+
+                </form>
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            <div>🏖️ R-P Loge | Gårdsgatan 4 | 462 40 Vänersborg</div>
+            <div>☎ 015 - 234 123 | ✉ info@rploge.se</div>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
